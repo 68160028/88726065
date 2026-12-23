@@ -58,3 +58,11 @@ function calculateAverage(scores) {
 
 console.log(calculateAverage([50, 8 , 95])); // 51
 console.log(calculateAverage([48, 52 , 71])); // 57
+console.log(calculateAverage([]));
+
+/*โจทย์ต่อยอด5.3*/
+let i = 0;
+while(i < favoriteSubjects.length){
+    console.log(`อันดับที่ ${i + 1}: ${favoriteSubjects[i]}`);
+    i++;
+}
